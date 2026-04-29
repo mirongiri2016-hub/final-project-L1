@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tech Learner</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+<script>
+    var user = localStorage.getItem("username");
+    if (!user) {
+        alert("Please login first!");
+        window.location.href = "login.html";
+    }
+</script>
+
+<div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="gk.html">General knowledge</a>
+    <a href="math.html">Mathematics</a>
+    <a href="science.html">Science</a>
+
+    <a href="login.html">Login</a>
+    <a href="register.html">Register</a>
+    <a href="#" onclick="logout()">Logout</a>
+</div>
+
+<div class="banner"></div>
+
+<div class="welcome-section">
+    <p>Welcome to Tech Learner Quiz Platform</p>
+</div>
+
+<div class="content">
+
+    <div class="box">
+        <img src="https://static.vecteezy.com/system/resources/previews/004/463/450/original/knowledge-quiz-word-on-colorful-abstract-background-free-vector.jpg">
+        <p>GK improves awareness and logical thinking.</p>
+        <button onclick="goToGK()">Start GK Quiz</button>
+    </div>
+
+    <div class="box">
+        <img src="https://cdn-icons-png.flaticon.com/512/2103/2103633.png">
+        <p>Enhance your math skills.</p>
+        <button onclick="goToMath()">Start Math Quiz</button>
+    </div>
+
+    <div class="box">
+        <img src="https://img.freepik.com/free-vector/science-lab-background_23-2148161926.jpg">
+        <p>Explore science concepts.</p>
+        <button onclick="goToScience()">Start Science Quiz</button>
+    </div>
+
+</div>
+
+<div class="footer">
+    <div>Follow us on</div>
+
+    <div class="footer-icons">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-youtube"></i>
+    </div>
+
+    <div class="footer-text">
+        Created by Tech Learner <br>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

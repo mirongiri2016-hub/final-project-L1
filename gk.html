@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GK Quiz</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="quiz-bg">
+
+<script>
+if (!localStorage.getItem("username")) {
+    window.location.href = "login.html";
+}
+</script>
+
+<h2>General Knowledge Quiz</h2>
+
+<p>1. Highest life expectancy country?</p>
+<button onclick="checkAnswer(true)">Japan</button>
+<button onclick="checkAnswer(false)">China</button>
+
+<p>2. Spanish Steps located in?</p>
+<button onclick="checkAnswer(true)">Rome</button>
+<button onclick="checkAnswer(false)">Italy</button>
+
+<a href="index.html">Back</a>
+
+<script src="script.js"></script>
+
+</body>
+</html>
